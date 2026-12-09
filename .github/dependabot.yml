@@ -12,6 +12,13 @@ updates:
     groups:
       npm-minor-patch:
         update-types: [minor, patch]
+    ignore:
+      # @grafana/* 13 needs React 19, the plugin is on React 18.
+      - dependency-name: "@grafana/*"
+        update-types: ["version-update:semver-major"]
+      # v7 breaks the ESLint config format.
+      - dependency-name: "eslint-plugin-react-hooks"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: gomod
     directory: /
