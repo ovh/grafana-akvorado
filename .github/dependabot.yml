@@ -13,9 +13,22 @@ updates:
       npm-minor-patch:
         update-types: [minor, patch]
     ignore:
-      # @grafana/* 13 needs React 19, the plugin is on React 18.
+      # @grafana/* majors, and the runtime packages' minors: 13.1.3 works with
+      # React 18, 13.3.x needs React 19 (npm ci fails with ERESOLVE). Patches flow.
       - dependency-name: "@grafana/*"
         update-types: ["version-update:semver-major"]
+      - dependency-name: "@grafana/data"
+        update-types: ["version-update:semver-minor"]
+      - dependency-name: "@grafana/i18n"
+        update-types: ["version-update:semver-minor"]
+      - dependency-name: "@grafana/runtime"
+        update-types: ["version-update:semver-minor"]
+      - dependency-name: "@grafana/schema"
+        update-types: ["version-update:semver-minor"]
+      - dependency-name: "@grafana/ui"
+        update-types: ["version-update:semver-minor"]
+      - dependency-name: "@grafana/plugin-ui"
+        update-types: ["version-update:semver-minor"]
       # v7 breaks the ESLint config format.
       - dependency-name: "eslint-plugin-react-hooks"
         update-types: ["version-update:semver-major"]
