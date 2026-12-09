@@ -62,7 +62,7 @@
     "sass": "1.63.2",
     "sass-loader": "13.3.1",
     "semver": "^7.6.3",
-    "style-loader": "3.3.3",
+    "style-loader": "4.0.0",
     "swc-loader": "^0.2.3",
     "terser-webpack-plugin": "^5.6.1",
     "ts-node": "^10.9.2",
