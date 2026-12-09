@@ -32,6 +32,10 @@ updates:
       # v7 breaks the ESLint config format.
       - dependency-name: "eslint-plugin-react-hooks"
         update-types: ["version-update:semver-major"]
+      # eslint 10: @grafana/eslint-config 8.2.0 needs eslint-plugin-jsdoc 51,
+      # which supports eslint 9 at most (npm ci fails with ERESOLVE).
+      - dependency-name: "eslint"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: gomod
     directory: /
