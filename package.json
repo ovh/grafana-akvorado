@@ -19,7 +19,7 @@
   "author": "Ovh",
   "license": "Apache-2.0",
   "devDependencies": {
-    "@babel/core": "^7.21.4",
+    "@babel/core": "^7.29.17",
     "@grafana/eslint-config": "^8.2.0",
     "@grafana/plugin-e2e": "^3.11.0",
     "@grafana/sign-plugin": "^4.0.0",
