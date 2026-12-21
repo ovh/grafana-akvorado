@@ -22,7 +22,7 @@ workflows:
         - 'actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5'
         - 'actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce'
         - 'magefile/mage-action@a662bd8c29d8106879588cfff83b2faf6e6f59db'
-        - 'softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60'
+        - 'softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5'
 dependencies:
     'actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8':
         ref: 'v4.2.2'
@@ -122,8 +122,8 @@ dependencies:
         commit: 'sha1-7fef3c1a6e8939d0b09062f14fec50d3c5d15fa1'
         owner_id: 3842088
         repo_id: 246281802
-    'softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60':
-        ref: 'v3.0.5'
-        commit: 'sha1-88b783939ccdbabad21b9a37510aed7fad5f2e60'
+    'softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5':
+        ref: 'v3.0.6'
+        commit: 'sha1-76df9a0d4636bcedaa4271df5a97749b18adabf5'
         owner_id: 2242
         repo_id: 204253808
